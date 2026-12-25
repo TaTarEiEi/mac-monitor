@@ -1,0 +1,7 @@
+# Built macOS app bundle & release archives (upload these to GitHub Releases instead)
+MacMonitor.app/
+dist/
+Assets/AppIcon.iconset/
+.DS_Store
+__pycache__/
+*.pyc
